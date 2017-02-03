@@ -1,8 +1,3 @@
-***
-[**Todo on Trello**](https://trello.com/b/6FHUXCBF/ted2go)  |  [**Discuss on Forum**](http://monkey2.monkey-x.com/forums/topic/ted2go-fork/)  |  [**Donate via PayPal**](https://paypal.me/engor/10)
-***
-
-
 ## About
 
 Ted2Go is an IDE for [Monkey2](http://monkey2.monkey-x.com/) languale. This is a fork of official Ted2 IDE.
