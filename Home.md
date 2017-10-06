@@ -66,7 +66,7 @@ Matthew Bowen, Mark Mcvittie, Simon Armstrong, Rudy van Etten, Hezkore, Sal Gund
 ## Authors
 
 Maintained by Evgeniy Goroshkin (nerobot/engor) and Mark Sibly (blitz-research). \
-Welcome to say thanks to us with PayPal donation:
+**Welcome to say thanks to us** via PayPal donation:
 * [Evgeniy](https://paypal.me/engor/10)
 * [Mark](https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&SESSION=4b0-ywDByLmsd6mwi5nMUVmhNxF4KsO1l8yfXbdg_Y6dFC-aNFR2UVXiNHe&dispatch=5885d80a13c0db1f8e263663d3faee8d795bb2096d7a7643a72ab88842aa1f54&rapidsState=Donation__DonationFlow___StateDonationLogin&rapidsStateSignature=5e365c25195e1b39303312960053f280d862ab5d)
 
